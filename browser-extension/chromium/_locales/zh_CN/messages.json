@@ -1,0 +1,6 @@
+{
+  "description": { "message": "把链接发送给本机的 Haulen 下载管理器。" },
+  "link": { "message": "使用 Haulen 下载" },
+  "selection": { "message": "下载选中链接" },
+  "page": { "message": "下载页面全部链接" }
+}
