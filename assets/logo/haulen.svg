@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="harbor" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#2F8597"/>
+      <stop offset="0.5" stop-color="#1B5E72"/>
+      <stop offset="1" stop-color="#0D3040"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="512" y1="220" x2="512" y2="600">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="tide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5CB3C9"/>
+      <stop offset="0.5" stop-color="#A9E6DA"/>
+      <stop offset="1" stop-color="#5CB3C9"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#harbor)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M296 262C296 420 420 450 512 584" stroke="#8FD3DF" stroke-opacity="0.75" stroke-width="40"/>
+    <path d="M728 262C728 420 604 450 512 584" stroke="#8FD3DF" stroke-opacity="0.75" stroke-width="40"/>
+    <path d="M512 246L512 590" stroke="url(#line)" stroke-width="56"/>
+    <path d="M404 492L512 600L620 492" stroke="#FFFFFF" stroke-width="56"/>
+    <path d="M262 640C300 800 420 806 512 806S724 800 762 640" stroke="url(#tide)" stroke-width="56"/>
+  </g>
+</svg>

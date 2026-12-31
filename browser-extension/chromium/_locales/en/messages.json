@@ -1,0 +1,6 @@
+{
+  "description": { "message": "Send links to the Haulen download manager on this Mac." },
+  "link": { "message": "Download with Haulen" },
+  "selection": { "message": "Download selected links" },
+  "page": { "message": "Download all links on this page" }
+}
