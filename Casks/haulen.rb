@@ -1,7 +1,7 @@
 cask "haulen" do
   # Filled in by scripts/update-cask.sh once a release is published.
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "dc66c3e6c8983d64c57fd973bce75a315a65df9db60a1a5ea5769b669310e9d2"
 
   url "https://github.com/dbarobin/haulen/releases/download/v#{version}/Haulen-#{version}.dmg"
   name "Haulen"
