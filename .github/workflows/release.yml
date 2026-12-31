@@ -9,15 +9,15 @@ permissions:
 
 jobs:
   test:
-    # Intel, because macos-latest can wait in the queue until GitHub gives up.
-    runs-on: macos-26-intel
+    # Apple silicon, because Homebrew has no finished aria2 for this Intel system and would compile it.
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v7
       - run: brew install --formula aria2
       - run: scripts/test.sh --live
 
   build:
-    # Builds for both architectures. macos-latest can wait in the queue until GitHub gives up.
+    # Builds for both architectures, with the oldest Xcode that is supported. macos-latest can wait in the queue until GitHub gives up.
     runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v7

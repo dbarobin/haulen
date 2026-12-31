@@ -273,7 +273,7 @@ struct HandlerRow: View {
     @State private var others: [URL] = []
 
     var body: some View {
-        SwitchRow(tr("handlers.\(target)"), caption: isOurs && others.isEmpty && target != .haulen ? tr("handlers.only") : nil, isOn: Binding(get: { isOurs }, set: set))
+        SwitchRow(tr("handlers.\(target)"), caption: isOurs && others.isEmpty && target != .haulen ? tr("handlers.only") : nil, isOn: Binding(get: { isOurs }, set: { set($0) }))
             .disabled((isOurs && others.isEmpty) || target == .haulen)
             .onAppear(perform: read)
     }

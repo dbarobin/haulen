@@ -397,7 +397,8 @@ struct FileTree: View {
     }
 
     private func row(isOn: Bool, symbol: String, name: String, size: Int64, done: Double?, set: @escaping @MainActor @Sendable (Bool) -> Void) -> some View {
-        Toggle(isOn: Binding(get: { isOn }, set: set)) {
+        // Passing `set` itself crashes the compiler of Xcode 26.
+        Toggle(isOn: Binding(get: { isOn }, set: { set($0) })) {
             HStack(spacing: 7) {
                 Image(systemName: symbol).font(.system(size: 12)).foregroundStyle(Theme.secondary).frame(width: 16)
                 Text(name).lineLimit(1).truncationMode(.middle)

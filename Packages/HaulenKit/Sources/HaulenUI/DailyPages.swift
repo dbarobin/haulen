@@ -34,7 +34,7 @@ struct GeneralPage: View {
                     MenuPicker(title: tr("general.language"), values: AppLanguage.allCases, selection: $store.value.general.language) { $0 == .system ? tr("general.followSystem") : $0 == .en ? "English" : "简体中文" }
                 }
                 SettingsRow(title: tr("general.appearance")) { Segments(values: AppAppearance.allCases, selection: $store.value.general.appearance) { $0 == .system ? tr("general.followSystem") : tr("appearance.\($0.rawValue)") } }
-                SwitchRow(tr("general.login"), caption: loginCaption, isOn: Binding(get: { login == .enabled || login == .requiresApproval }, set: setLogin))
+                SwitchRow(tr("general.login"), caption: loginCaption, isOn: Binding(get: { login == .enabled || login == .requiresApproval }, set: { setLogin($0) }))
                 if login == .requiresApproval { SettingsRow(title: tr("login.approve")) { Button(tr("login.open")) { SMAppService.openSystemSettingsLoginItems() }.buttonStyle(QuietButtonStyle()) } }
             }
             HStack(alignment: .top, spacing: 12) {
