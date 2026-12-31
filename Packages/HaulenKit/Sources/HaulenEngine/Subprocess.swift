@@ -79,12 +79,12 @@ public final class RunningProcess: @unchecked Sendable {
         read(error, onError)
         // Reports the exit only after all output has been read.
         done.notify(queue: .global()) { [self] in
-            let (status, waiting) = lock.withLock { () -> (Int32, [CheckedContinuation<Int32, Never>]) in
-                status = process.terminationStatus
+            let (code, waiting) = lock.withLock { () -> (Int32, [CheckedContinuation<Int32, Never>]) in
+                self.status = process.terminationStatus
                 defer { waiters = [] }
                 return (process.terminationStatus, waiters)
             }
-            for waiter in waiting { waiter.resume(returning: status) }
+            for waiter in waiting { waiter.resume(returning: code) }
         }
     }
 
