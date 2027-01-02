@@ -6,7 +6,7 @@
 
 **稳稳拉回，静静完成。**
 
-[下载](#安装) · [捐赠](https://ko-fi.com/robinwen) · [English](README.md)
+[下载](#安装) · [赞助](https://github.com/sponsors/dbarobin) · [捐赠](https://ko-fi.com/robinwen) · [English](README.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/main-zh-Hans-dark.png">
@@ -84,7 +84,7 @@ Haulen 没有统计、没有账号、没有自建服务器。它只连接你要�
 
 ## 支持
 
-如果 Haulen 帮到了你，欢迎[在 Ko-fi 请我喝杯咖啡](https://ko-fi.com/robinwen)。
+如果 Haulen 帮到了你，欢迎[在 GitHub 上赞助我](https://github.com/sponsors/dbarobin)，或[在 Ko-fi 请我喝杯咖啡](https://ko-fi.com/robinwen)。
 
 ## 许可证
 

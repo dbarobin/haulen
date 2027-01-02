@@ -6,7 +6,7 @@
 
 **Haul it in, steady and quiet.**
 
-[Download](#install) · [Donate](https://ko-fi.com/robinwen) · [简体中文](README.zh-CN.md)
+[Download](#install) · [Sponsor](https://github.com/sponsors/dbarobin) · [Donate](https://ko-fi.com/robinwen) · [简体中文](README.zh-CN.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/main-en-dark.png">
@@ -84,7 +84,7 @@ Found a bug? [Open an issue](https://github.com/dbarobin/haulen/issues). To buil
 
 ## Support
 
-If Haulen helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/robinwen).
+If Haulen helps you, you can [sponsor me on GitHub](https://github.com/sponsors/dbarobin) or [buy me a coffee on Ko-fi](https://ko-fi.com/robinwen).
 
 ## License
 
